@@ -10,8 +10,6 @@ I have graduated with a B.Sc. in Computer Science & Engineering and enjoy turnin
 - [**Perla Tests**](https://github.com/IsratJahan-IJ/perla_tests) — 28 Selenium and Pytest browser tests covering registration, login, and profile workflows for Perla.
 - [**DiamondBD**](https://github.com/IsratJahan-IJ/DiamondBD-academic_project_of_CSE-4155) — A diamond price prediction and Bangladesh market-markup analysis project using Python and Random Forest.
 - [**Solvo**](https://github.com/IsratJahan-IJ/solvo-academic_project_of_CSE-4113) — A student-friendly smart budget management system built with JavaScript, Node.js, Express, and a database.
-- [**HTML Mastery**](https://github.com/IsratJahan-IJ/HTML-Mastery-Repo) — Structured HTML exercises covering document structure, attributes, formatting, and semantic markup.
-- [**Daily Developer Log**](https://github.com/IsratJahan-IJ/Daily-Developer-Log) — A daily record of my web development learning journey.
 
 ## 🛠️ Tech Stack
 
