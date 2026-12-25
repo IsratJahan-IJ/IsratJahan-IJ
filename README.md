@@ -17,7 +17,7 @@ I have graduated with a B.Sc. in Computer Science & Engineering and enjoy turnin
 - **Web:** Node.js, Express.js, REST APIs
 - **Data & ML:** Pandas, Seaborn, Scikit-learn, Jupyter Notebook
 - **Testing:** Selenium, Pytest
-- **Data & ORM:** SQLite, Prisma
+- **Data & ORM:** MySQL, SQLite, Prisma
 - **Tools:** Git, GitHub, VS Code
 
 ## 🎯 Current Direction
