@@ -1,29 +1,34 @@
-# 🌟 Hello World! I'm Israt Jahan
+# 👋 Hi, I'm Israt Jahan
 
-### 🎓 CSE Student & Aspiring Data Analyst
+### 🎓 B.Sc. in Computer Science & Engineering Graduate | Aspiring Data Analyst
 
-Welcome to my first steps on GitHub! I'm currently studying **B.Sc. in Computer Science & Engineering** and I love finding digital solutions for real-world problems.
+I have graduated with a B.Sc. in Computer Science & Engineering and enjoy turning ideas and data into practical, thoughtful solutions. I am especially interested in data analysis, full-stack development, web automation, and UI/UX design.
 
----
+## 🚀 Featured Projects
 
-## 🎯 My Journey & Goals
+- [**Perla**](https://github.com/IsratJahan-IJ/perla) — A full-stack personal task and wish manager built with Node.js, Express, Prisma, SQLite, JWT, and vanilla JavaScript.
+- [**Perla Tests**](https://github.com/IsratJahan-IJ/perla_tests) — 28 Selenium and Pytest browser tests covering registration, login, and profile workflows for Perla.
+- [**DiamondBD**](https://github.com/IsratJahan-IJ/DiamondBD-academic_project_of_CSE-4155) — A diamond price prediction and Bangladesh market-markup analysis project using Python and Random Forest.
+- [**Solvo**](https://github.com/IsratJahan-IJ/solvo-academic_project_of_CSE-4113) — A student-friendly smart budget management system built with JavaScript, Node.js, Express, and a database.
+- [**HTML Mastery**](https://github.com/IsratJahan-IJ/HTML-Mastery-Repo) — Structured HTML exercises covering document structure, attributes, formatting, and semantic markup.
+- [**Daily Developer Log**](https://github.com/IsratJahan-IJ/Daily-Developer-Log) — A daily record of my web development learning journey.
 
-I'm focused on building a solid foundation to achieve my main career goal:
+## 🛠️ Tech Stack
 
-* **Primary Goal:** I'm working hard to become a **Data Analyst** who leverages data to drive intelligent business decisions. I enjoy turning numbers and information into clear, smart decisions.
-* **Current Focus:** I'm heavily focused on learning **Python**. It's the language I'm using for most of my current academic projects.
-* **Creative Interest:** I have a strong interest in **UI/UX Design**. I believe that good code should also be easy and enjoyable for people to use!
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Web:** Node.js, Express.js, REST APIs
+- **Data & ML:** Pandas, Seaborn, Scikit-learn, Jupyter Notebook
+- **Testing:** Selenium, Pytest
+- **Data & ORM:** SQLite, Prisma
+- **Tools:** Git, GitHub, VS Code
 
----
+## 🎯 Current Direction
 
-## 💻 What I'm Working On
+- Building stronger data analysis and visualization skills
+- Developing end-to-end web applications
+- Writing reliable automated tests
+- Exploring data-driven problem solving and UI/UX design
 
-I'm starting small to learn big! This section covers my current activities:
+## 📫 GitHub
 
-* **Python Practice:** I am actively learning the basics of Python and its core libraries.
-* **Academic Projects:** I am currently implementing **small projects** for my university courses to turn theory into practice.
-* **Building a Portfolio:** Every piece of code I write is stored here on GitHub to track my progress and share my work.
-
----
-
-> "Learning is a treasure that will follow its owner everywhere." - Chinese Proverb
+You can explore my projects and development journey here: [@IsratJahan-IJ](https://github.com/IsratJahan-IJ)
